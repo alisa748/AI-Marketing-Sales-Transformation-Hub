@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+<title id="title">Story MNP: проверьте условия переноса</title><desc id="desc">Черновой вертикальный креатив для stories с тремя шагами переноса.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#121831"/><stop offset=".6" stop-color="#27275d"/><stop offset="1" stop-color="#12493f"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><circle cx="930" cy="300" r="270" fill="#8b86ff" opacity=".14"/><circle cx="110" cy="1510" r="300" fill="#57d4ad" opacity=".12"/>
+<text x="78" y="140" fill="#c3c9ff" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="3">[БРЕНД] · MNP</text>
+<text x="78" y="375" fill="#fff" font-family="Arial,sans-serif" font-size="83" font-weight="700">Сначала</text><text x="78" y="470" fill="#fff" font-family="Arial,sans-serif" font-size="83" font-weight="700">проверьте</text><text x="78" y="565" fill="#fff" font-family="Arial,sans-serif" font-size="83" font-weight="700">условия.</text>
+<text x="82" y="653" fill="#d9ddf3" font-family="Arial,sans-serif" font-size="31">Перенос номера — по шагам.</text>
+<rect x="78" y="770" width="924" height="500" rx="36" fill="#fff" opacity=".97"/>
+<circle cx="138" cy="870" r="26" fill="#716aff"/><text x="194" y="881" fill="#151b31" font-family="Arial,sans-serif" font-size="34" font-weight="700">1. Проверьте доступность</text>
+<line x1="138" y1="905" x2="138" y2="1005" stroke="#d9dced" stroke-width="4"/>
+<circle cx="138" cy="1037" r="26" fill="#716aff"/><text x="194" y="1048" fill="#151b31" font-family="Arial,sans-serif" font-size="34" font-weight="700">2. Сверьте требования</text>
+<line x1="138" y1="1070" x2="138" y2="1160" stroke="#d9dced" stroke-width="4"/>
+<circle cx="138" cy="1188" r="26" fill="#716aff"/><text x="194" y="1199" fill="#151b31" font-family="Arial,sans-serif" font-size="34" font-weight="700">3. Сравните тариф</text>
+<text x="82" y="1340" fill="#dfe2f5" font-family="Arial,sans-serif" font-size="27">[Название тарифа] · [полная цена]</text><text x="82" y="1390" fill="#bdc4df" font-family="Arial,sans-serif" font-size="20">[Регион / условия участия — подтвердить]</text>
+<rect x="78" y="1485" width="924" height="115" rx="24" fill="#716aff"/><text x="180" y="1559" fill="#fff" font-family="Arial,sans-serif" font-size="35" font-weight="700">Проверить условия переноса</text>
+<text x="78" y="1708" fill="#c6cae2" font-family="Arial,sans-serif" font-size="22">Ваш номер. Ваш выбор.</text><text x="78" y="1765" fill="#98a0bf" font-family="Arial,sans-serif" font-size="18">[URL] · [срок и юридические условия]</text>
+<text x="78" y="1840" fill="#9299b7" font-family="Arial,sans-serif" font-size="16">Черновик. Проверить safe zones, offer и Legal перед размещением.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
+<title id="title">Баннер MNP для ленты: Ваш номер. Ваш выбор.</title><desc id="desc">Черновой вертикальный рекламный баннер с карточкой тарифа, полями для подтверждённых условий и кнопкой проверки.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10172f"/><stop offset="1" stop-color="#27275d"/></linearGradient><linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b86ff" stop-opacity=".85"/><stop offset="1" stop-color="#60dfbc" stop-opacity=".55"/></linearGradient></defs>
+<rect width="1080" height="1350" fill="url(#bg)"/><circle cx="930" cy="130" r="250" fill="url(#glow)" opacity=".15"/><circle cx="80" cy="1100" r="310" fill="#625bff" opacity=".16"/>
+<text x="78" y="106" fill="#bfc5ff" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="3">[БРЕНД] · MNP</text>
+<text x="78" y="272" fill="#fff" font-family="Arial,sans-serif" font-size="85" font-weight="700" letter-spacing="-3">Ваш номер.</text><text x="78" y="368" fill="#fff" font-family="Arial,sans-serif" font-size="85" font-weight="700" letter-spacing="-3">Ваш выбор.</text>
+<text x="82" y="448" fill="#d9ddf3" font-family="Arial,sans-serif" font-size="33">Думаете перенести номер?</text><text x="82" y="495" fill="#d9ddf3" font-family="Arial,sans-serif" font-size="33">Сначала проверьте условия.</text>
+<rect x="78" y="575" width="924" height="350" rx="34" fill="#fff" opacity=".97"/>
+<text x="124" y="652" fill="#635bff" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="2">ВАЖНО СРАВНИТЬ</text>
+<text x="124" y="728" fill="#151b31" font-family="Arial,sans-serif" font-size="39" font-weight="700">[Название тарифа]</text>
+<line x1="124" y1="766" x2="956" y2="766" stroke="#e1e4ee" stroke-width="2"/>
+<text x="124" y="825" fill="#5c6478" font-family="Arial,sans-serif" font-size="26">Цена и состав: [вставить утверждённые]</text><text x="124" y="873" fill="#5c6478" font-family="Arial,sans-serif" font-size="26">Регион и MNP-условия: [подтвердить]</text>
+<rect x="78" y="1000" width="530" height="100" rx="22" fill="#716aff"/><text x="117" y="1064" fill="#fff" font-family="Arial,sans-serif" font-size="31" font-weight="700">Проверить условия</text>
+<text x="78" y="1190" fill="#c8cce4" font-family="Arial,sans-serif" font-size="22">[URL] · [Срок/условия акции — если применимо]</text><text x="78" y="1245" fill="#989fbe" font-family="Arial,sans-serif" font-size="18">Макет: заполнить и согласовать оффер и юридический текст до публикации.</text>
+</svg>

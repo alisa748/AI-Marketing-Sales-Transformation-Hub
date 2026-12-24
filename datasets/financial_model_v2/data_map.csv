@@ -1,0 +1,8 @@
+﻿domain,existing,extension,rule
+competition / customer feedback,"baseline and live competitor_tariffs, customer_feedback",assumptions; independent offer experiment,fictional tariffs only; public facts separate
+channel spend,"marketing_budget, marketing_campaigns",channel_reference; campaign_budget_response; budget_allocation_scenarios,budget ledger is reference; campaign spend reconcile locally; no sum across sources
+lead scoring / MNP / funnel,"leads, sales_funnel, marketing_funnel, mnp_requests","customer_monetization (reactivation), standalone landing experiment",no new historical lead labels; MNP uplift not added separately to activations
+customer growth,customers,customer_monetization; commercial_90d,3000 modeled existing cohort; separate from new/reacquired customers
+content factory,process_measurements_model_v1,content_production_economics; creative_landing_experiments,vendor cash saving; internal hours not counted as cash
+AI economics,hub_v3.py; process_measurements_model_v1,ai_resource_costs; implementation_costs; cost_ledger_90d,resource envelope replaces per-run estimates; no double counting
+portfolio,financial_model_v1 if installed,business_impact_model; economics_input_*,V2 alternative scope; never sum V1/V2 or scenarios

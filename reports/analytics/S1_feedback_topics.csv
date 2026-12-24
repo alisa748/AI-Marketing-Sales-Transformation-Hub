@@ -1,0 +1,11 @@
+topic,n,mean_score,period
+app,317,5.0504731861198735,baseline
+coverage,283,5.134275618374558,baseline
+mnp,300,5.25,baseline
+price,303,5.448844884488449,baseline
+support,297,5.404040404040404,baseline
+app,30,4.0,live_update
+coverage,28,5.392857142857143,live_update
+mnp,37,5.756756756756757,live_update
+price,31,5.451612903225806,live_update
+support,24,6.0,live_update

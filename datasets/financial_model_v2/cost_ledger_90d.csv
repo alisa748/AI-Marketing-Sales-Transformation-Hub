@@ -1,0 +1,82 @@
+﻿scenario,cost_id,group,description,before_rub,after_rub,source,status
+conservative,allocated-fot,fot,Выделенный ФОТ (без сокращения выплат),799200,799200,assumptions.csv: 666 h × 1200; model,synthetic_model_assumption
+conservative,channel-search,digital,Стоимость канала search,218368,240205,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+conservative,channel-social,digital,Стоимость канала social,198400,119040,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+conservative,channel-affiliate,digital,Стоимость канала affiliate,139841,195777,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+conservative,channel-bank_app,digital,Стоимость канала bank_app,135190,81114,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+conservative,channel-organic,digital,Стоимость канала organic,178681,107209,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+conservative,vendor-research,contractors,Исследования,30000,25000,content_production_economics.csv; model,synthetic_model_assumption
+conservative,vendor-copy,contractors,Рекламные тексты и CRM-копирайтинг,24000,21000,content_production_economics.csv; model,synthetic_model_assumption
+conservative,vendor-banner,contractors,Баннеры и изображения,36000,30000,content_production_economics.csv; model,synthetic_model_assumption
+conservative,vendor-video,contractors,Видео,30000,30000,content_production_economics.csv; model,synthetic_model_assumption
+conservative,vendor-landing,contractors,Лендинги,36000,36000,content_production_economics.csv; model,synthetic_model_assumption
+conservative,vendor-deck,contractors,Презентации,24000,24000,content_production_economics.csv; model,synthetic_model_assumption
+conservative,other-existing,other,Прочие текущие расходы,45000,45000,assumptions: separate model envelope,synthetic_model_assumption
+conservative,program-retention,other,Дополнительные расходы программы retention,0,3000,customer_monetization.csv; model,synthetic_model_assumption
+conservative,program-upsell,other,Дополнительные расходы программы upsell,0,1800,customer_monetization.csv; model,synthetic_model_assumption
+conservative,program-crosssell,other,Дополнительные расходы программы crosssell,0,1500,customer_monetization.csv; model,synthetic_model_assumption
+conservative,program-reactivation,other,Дополнительные расходы программы reactivation,0,2400,customer_monetization.csv; model,synthetic_model_assumption
+conservative,ai-llm_input,ai,llm_input,0,4000,ai_resource_costs.csv; model,synthetic_model_assumption
+conservative,ai-llm_output,ai,llm_output,0,4000,ai_resource_costs.csv; model,synthetic_model_assumption
+conservative,ai-embedding,ai,embedding,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+conservative,ai-reranking,ai,reranking,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+conservative,ai-image_generation,ai,image_generation,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+conservative,ai-video_generation,ai,video_generation,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+conservative,ai-infrastructure,ai,infrastructure,0,9000,ai_resource_costs.csv; model,synthetic_model_assumption
+conservative,ai-support,ai,support,0,9000,ai_resource_costs.csv; model,synthetic_model_assumption
+conservative,impl-integration,implementation,"Интеграция, настройка, тестирование",0,35000,implementation_costs.csv; model,synthetic_model_assumption
+conservative,impl-training,implementation,"Обучение, управление изменениями",0,25000,implementation_costs.csv; model,synthetic_model_assumption
+base,allocated-fot,fot,Выделенный ФОТ (без сокращения выплат),799200,799200,assumptions.csv: 666 h × 1200; model,synthetic_model_assumption
+base,channel-search,digital,Стоимость канала search,218368,174694,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+base,channel-social,digital,Стоимость канала social,198400,119040,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+base,channel-affiliate,digital,Стоимость канала affiliate,139841,195777,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+base,channel-bank_app,digital,Стоимость канала bank_app,135190,94633,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+base,channel-organic,digital,Стоимость канала organic,178681,107209,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+base,vendor-research,contractors,Исследования,30000,20000,content_production_economics.csv; model,synthetic_model_assumption
+base,vendor-copy,contractors,Рекламные тексты и CRM-копирайтинг,24000,15000,content_production_economics.csv; model,synthetic_model_assumption
+base,vendor-banner,contractors,Баннеры и изображения,36000,20000,content_production_economics.csv; model,synthetic_model_assumption
+base,vendor-video,contractors,Видео,30000,20000,content_production_economics.csv; model,synthetic_model_assumption
+base,vendor-landing,contractors,Лендинги,36000,24000,content_production_economics.csv; model,synthetic_model_assumption
+base,vendor-deck,contractors,Презентации,24000,18000,content_production_economics.csv; model,synthetic_model_assumption
+base,other-existing,other,Прочие текущие расходы,45000,45000,assumptions: separate model envelope,synthetic_model_assumption
+base,program-retention,other,Дополнительные расходы программы retention,0,4500,customer_monetization.csv; model,synthetic_model_assumption
+base,program-upsell,other,Дополнительные расходы программы upsell,0,2700,customer_monetization.csv; model,synthetic_model_assumption
+base,program-crosssell,other,Дополнительные расходы программы crosssell,0,2400,customer_monetization.csv; model,synthetic_model_assumption
+base,program-reactivation,other,Дополнительные расходы программы reactivation,0,3600,customer_monetization.csv; model,synthetic_model_assumption
+base,ai-llm_input,ai,llm_input,0,4000,ai_resource_costs.csv; model,synthetic_model_assumption
+base,ai-llm_output,ai,llm_output,0,4000,ai_resource_costs.csv; model,synthetic_model_assumption
+base,ai-embedding,ai,embedding,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+base,ai-reranking,ai,reranking,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+base,ai-image_generation,ai,image_generation,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+base,ai-video_generation,ai,video_generation,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+base,ai-infrastructure,ai,infrastructure,0,9000,ai_resource_costs.csv; model,synthetic_model_assumption
+base,ai-support,ai,support,0,9000,ai_resource_costs.csv; model,synthetic_model_assumption
+base,impl-integration,implementation,"Интеграция, настройка, тестирование",0,35000,implementation_costs.csv; model,synthetic_model_assumption
+base,impl-training,implementation,"Обучение, управление изменениями",0,25000,implementation_costs.csv; model,synthetic_model_assumption
+optimistic,allocated-fot,fot,Выделенный ФОТ (без сокращения выплат),799200,799200,assumptions.csv: 666 h × 1200; model,synthetic_model_assumption
+optimistic,channel-search,digital,Стоимость канала search,218368,131021,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+optimistic,channel-social,digital,Стоимость канала social,198400,119040,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+optimistic,channel-affiliate,digital,Стоимость канала affiliate,139841,195777,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+optimistic,channel-bank_app,digital,Стоимость канала bank_app,135190,81114,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+optimistic,channel-organic,digital,Стоимость канала organic,178681,107209,budget_allocation_scenarios.csv: cost_preserve_volume; model,synthetic_model_assumption
+optimistic,vendor-research,contractors,Исследования,30000,15000,content_production_economics.csv; model,synthetic_model_assumption
+optimistic,vendor-copy,contractors,Рекламные тексты и CRM-копирайтинг,24000,10000,content_production_economics.csv; model,synthetic_model_assumption
+optimistic,vendor-banner,contractors,Баннеры и изображения,36000,12000,content_production_economics.csv; model,synthetic_model_assumption
+optimistic,vendor-video,contractors,Видео,30000,20000,content_production_economics.csv; model,synthetic_model_assumption
+optimistic,vendor-landing,contractors,Лендинги,36000,12000,content_production_economics.csv; model,synthetic_model_assumption
+optimistic,vendor-deck,contractors,Презентации,24000,12000,content_production_economics.csv; model,synthetic_model_assumption
+optimistic,other-existing,other,Прочие текущие расходы,45000,45000,assumptions: separate model envelope,synthetic_model_assumption
+optimistic,program-retention,other,Дополнительные расходы программы retention,0,6000,customer_monetization.csv; model,synthetic_model_assumption
+optimistic,program-upsell,other,Дополнительные расходы программы upsell,0,3600,customer_monetization.csv; model,synthetic_model_assumption
+optimistic,program-crosssell,other,Дополнительные расходы программы crosssell,0,3200,customer_monetization.csv; model,synthetic_model_assumption
+optimistic,program-reactivation,other,Дополнительные расходы программы reactivation,0,4800,customer_monetization.csv; model,synthetic_model_assumption
+optimistic,ai-llm_input,ai,llm_input,0,4000,ai_resource_costs.csv; model,synthetic_model_assumption
+optimistic,ai-llm_output,ai,llm_output,0,4000,ai_resource_costs.csv; model,synthetic_model_assumption
+optimistic,ai-embedding,ai,embedding,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+optimistic,ai-reranking,ai,reranking,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+optimistic,ai-image_generation,ai,image_generation,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+optimistic,ai-video_generation,ai,video_generation,0,1000,ai_resource_costs.csv; model,synthetic_model_assumption
+optimistic,ai-infrastructure,ai,infrastructure,0,9000,ai_resource_costs.csv; model,synthetic_model_assumption
+optimistic,ai-support,ai,support,0,9000,ai_resource_costs.csv; model,synthetic_model_assumption
+optimistic,impl-integration,implementation,"Интеграция, настройка, тестирование",0,35000,implementation_costs.csv; model,synthetic_model_assumption
+optimistic,impl-training,implementation,"Обучение, управление изменениями",0,25000,implementation_costs.csv; model,synthetic_model_assumption

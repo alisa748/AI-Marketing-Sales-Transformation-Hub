@@ -1,0 +1,11 @@
+barrier,count,period
+unknown,370,baseline
+price,370,baseline
+card_requirement,355,baseline
+document_mismatch,344,baseline
+process_friction,335,baseline
+process_friction,51,live_update
+price,47,live_update
+unknown,43,live_update
+document_mismatch,39,live_update
+card_requirement,36,live_update

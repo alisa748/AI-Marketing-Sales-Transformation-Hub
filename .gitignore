@@ -1,0 +1,68 @@
+
+# Archived prototypes
+archive/
+
+# macOS
+.DS_Store
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+.openclaw/
+
+# Local storage and backups
+*.log
+*.bak
+*.save
+*.tmp
+vector-storage/
+archive/
+
+# Generated outputs
+outputs/
+artifacts/*
+!artifacts/alpha_mobile_ai_transformation_2026-12-24/
+
+# Local knowledge corpora and vector database state
+knowledge-base/
+vector-storage/
+
+# Keep local executed notebooks out; publish only sanitized copies
+notebooks/*
+!notebooks/public/
+notebooks/public/*
+!notebooks/public/**
+
+
+
+# Local OpenClaw management/setup scripts and superseded deck
+/hub_v3.py
+/hub_v31.py
+/hub_v32.py
+/artifacts/alpha_mobile_ai_transformation_2026-12-24/13_Презентация_для_руководства.html
+/artifacts/alpha_mobile_ai_transformation_2026-12-24/13_Презентация_для_руководства.pdf
+/artifacts/alpha_mobile_ai_transformation_2026-12-24/13_Презентация_для_руководства.pptx
+
+# Exclude retrieval rows containing contact strings and temporary Office export
+/reports/retrieval_evaluation.csv
+/artifacts/alpha_mobile_ai_transformation_2026-12-24/final_employer/.deck_export_temp.pptx
+
+# PowerPoint export working copies
+/artifacts/alpha_mobile_ai_transformation_2026-12-24/final_employer/.deck_export_final_20261224.pptx
+/artifacts/alpha_mobile_ai_transformation_2026-12-24/final_employer/export_temp_final.pptx

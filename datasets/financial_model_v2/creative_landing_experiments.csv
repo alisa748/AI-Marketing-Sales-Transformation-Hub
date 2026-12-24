@@ -1,0 +1,11 @@
+﻿experiment_id,scenario_type,outcome,arm,eligible_units,conversions,rate,illustrative_test_cost_rub,aggregation,status
+EXP-MODEL-01,creative_search,qualified_lead,control,2000,90,0.045,0,standalone_example_not_additive,synthetic_model_assumption
+EXP-MODEL-01,creative_search,qualified_lead,treatment,2000,110,0.055,6000,standalone_example_not_additive,synthetic_model_assumption
+EXP-MODEL-02,creative_social,click,control,5000,100,0.02,0,standalone_example_not_additive,synthetic_model_assumption
+EXP-MODEL-02,creative_social,click,treatment,5000,135,0.027,8000,standalone_example_not_additive,synthetic_model_assumption
+EXP-MODEL-03,landing_mnp,application,control,1500,120,0.08,0,standalone_example_not_additive,synthetic_model_assumption
+EXP-MODEL-03,landing_mnp,application,treatment,1500,147,0.098,12000,standalone_example_not_additive,synthetic_model_assumption
+EXP-MODEL-04,offer_family,activation,control,1000,40,0.04,0,standalone_example_not_additive,synthetic_model_assumption
+EXP-MODEL-04,offer_family,activation,treatment,1000,48,0.048,5000,standalone_example_not_additive,synthetic_model_assumption
+EXP-MODEL-05,seo_landing,lead,control,1200,48,0.04,0,standalone_example_not_additive,synthetic_model_assumption
+EXP-MODEL-05,seo_landing,lead,treatment,1200,60,0.05,7000,standalone_example_not_additive,synthetic_model_assumption

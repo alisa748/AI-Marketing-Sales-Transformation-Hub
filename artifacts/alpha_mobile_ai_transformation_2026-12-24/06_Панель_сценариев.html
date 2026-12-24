@@ -1,0 +1,29 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Панель сценариев</title>
+<style>
+:root{--navy:#14243a;--red:#e21b3c;--muted:#617286;--line:#dce3ec;--bg:#f4f6fa;--card:#fff}
+body{margin:0;background:var(--bg);font:16px -apple-system,BlinkMacSystemFont,'Segoe UI',Arial;color:var(--navy)}
+main{max-width:1120px;margin:28px auto;padding:0 18px}header{background:var(--navy);color:white;border-radius:20px;padding:28px 32px}
+h1{margin:0 0 8px;font-size:30px}.sub{color:#cbd5e1}.controls{margin:22px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+select,button{border:1px solid var(--line);border-radius:10px;padding:11px 14px;font:inherit;background:white;color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 4px 14px #14243a0a}
+.label{color:var(--muted);font-size:13px}.value{font-size:26px;font-weight:700;margin:7px 0}.danger{color:var(--red)}.bar{height:13px;background:#e5eaf0;border-radius:8px;overflow:hidden;margin:15px 0}.bar span{display:block;height:100%;background:var(--red)}
+section{margin:18px 0}.note{font-size:13px;color:var(--muted);line-height:1.5}table{width:100%;border-collapse:collapse;background:white;border-radius:14px;overflow:hidden}td,th{padding:11px;border-bottom:1px solid var(--line);text-align:left}th{background:#eaf0f6}footer{margin:26px 0;color:var(--muted);font-size:12px}
+</style>
+<main><header><h1>Панель программы ИИ-трансформации</h1><div class="sub">90-дневные альтернативные сценарии · RUB · проектная финансовая модель</div></header>
+<div class="controls"><label for="s">Сценарий:</label><select id="s"></select><button id="compare">Показать сравнение</button></div>
+<div class="grid" id="kpis"></div>
+<section class="card"><div class="label">Чистая экономия к целевым 20% — фиксированные результаты Economics MCP</div><div class="bar"><span id="bar"></span></div><div id="targetText"></div></section>
+<section class="card"><h2>Три альтернативы</h2><table><thead><tr><th>Сценарий</th><th>Чистая экономия</th><th>Доля базы</th><th>Разрыв до −20%</th><th>Net часы</th></tr></thead><tbody id="tbl"></tbody></table></section>
+<section class="note">Данные модели вымышленного MVNO, не фактическая отчётность Альфа-Мобайл. Интерактивность переключает только три заранее рассчитанных сценария; свободная экстраполяция и подключение к live-данным не предусмотрены. Часы не равны экономии ФОТ; выручка/маржа не прибавляются к сокращению расходов.</section>
+<footer>AI Marketing &amp; Sales Transformation Hub V3.2 · 24.12.2026</footer></main>
+<script>const data=[{"id": "conservative", "name": "Консервативный", "cash": 42435, "pct": 2.2397, "gap": 336501, "hours": 148, "activations": 250, "revenue": 18675, "margin": 10832, "roi": 47.15, "payback": 52.72}, {"id": "base", "name": "Базовый", "cash": 138927, "pct": 7.3325, "gap": 240009, "hours": 129, "activations": 255, "revenue": 36750, "margin": 21315, "roi": 154.36, "payback": 27.15}, {"id": "optimistic", "name": "Оптимистичный", "cash": 227719, "pct": 12.0189, "gap": 151217, "hours": 113, "activations": 263, "revenue": 59100, "margin": 34278, "roi": 253.02, "payback": 18.77}]; const fmt=n=>new Intl.NumberFormat('ru-RU').format(n); const s=document.getElementById('s');
+data.forEach(x=>{const o=document.createElement('option');o.value=x.id;o.textContent=x.name;s.appendChild(o)});
+function render(){const x=data.find(a=>a.id===s.value);document.getElementById('kpis').innerHTML=[
+['Чистая экономия',fmt(x.cash)+' ₽'],['Сокращение бюджета',x.pct.toFixed(2).replace('.',',')+'%'],['Разрыв до цели',fmt(x.gap)+' ₽'],['Высвобождено времени',x.hours+' ч'],['Прогноз активаций',x.activations],['Δ выручки отдельно',fmt(x.revenue)+' ₽']
+].map(a=>'<div class="card"><div class="label">'+a[0]+'</div><div class="value">'+a[1]+'</div></div>').join('');
+document.getElementById('bar').style.width=Math.min(100,x.pct/20*100)+'%';
+document.getElementById('targetText').innerHTML='<b>'+x.pct.toFixed(2).replace('.',',')+'%</b> от базы против требуемых 20%. Подтверждённый результат: нет.';
+document.getElementById('tbl').innerHTML=data.map(a=>'<tr><td>'+a.name+'</td><td>'+fmt(a.cash)+' ₽</td><td>'+a.pct.toFixed(2).replace('.',',')+'%</td><td>'+fmt(a.gap)+' ₽</td><td>'+a.hours+' ч</td></tr>').join('')}
+s.onchange=render;document.getElementById('compare').onclick=()=>document.getElementById('tbl').scrollIntoView({behavior:'smooth'});render();
+</script></html>

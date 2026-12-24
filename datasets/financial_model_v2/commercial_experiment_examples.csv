@@ -1,0 +1,7 @@
+﻿experiment,eligible_units,baseline_events,treatment_events,incremental_positive_events,net_revenue_per_event_month_rub,billed_months,incremental_revenue_rub,incremental_contribution_rub,additional_test_cost_rub,incremental_margin_net_of_test_rub,aggregation,constraint,status
+MNP reminder,200,28,35,7,650,1.5,6825,3958,3500,458,standalone_non_additive,Do not add to modeled acquisition uplift; separate experiment,synthetic_model_assumption
+Lead scoring,300,30,39,9,650,1.5,8775,5090,5000,90,standalone_non_additive,Score from pre-outcome fields; held-out temporal test; not incremental until randomized,synthetic_model_assumption
+Retention offer,200,18,14,4,650,1.5,3900,2262,1800,462,standalone_non_additive,Churn event: improvement is before-after; separate from portfolio retention,synthetic_model_assumption
+Family tariff offer,300,15,24,9,120,1.5,1620,940,2500,-1560,standalone_non_additive,Additional monthly revenue after discounts; distinct price/offer experiment,synthetic_model_assumption
+Organic SEO,400,20,26,6,650,1.5,5850,3393,4000,-607,standalone_non_additive,Separate organic acquisition test; not additive to channel response,synthetic_model_assumption
+Bank ecosystem cross-sell,200,10,15,5,200,1.5,1500,870,2500,-1630,standalone_non_additive,Only hypothetical MVNO-recognized revenue; bank revenue excluded,synthetic_model_assumption

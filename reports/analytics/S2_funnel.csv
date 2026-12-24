@@ -1,0 +1,3 @@
+period,leads,qualified,application,activated
+baseline,5000,2340,1162,587
+live_update,600,274,147,75

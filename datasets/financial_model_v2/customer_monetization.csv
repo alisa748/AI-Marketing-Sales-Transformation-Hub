@@ -1,0 +1,13 @@
+﻿scenario,program,cohort_id,eligible_count,event,before_events,after_events,incremental_positive_events,net_revenue_per_event_month_rub,billed_months_in_90d,incremental_revenue_rub,incremental_contribution_before_program_cost_rub,additional_program_cost_rub,status,overlap_rule
+conservative,retention,existing_retention,800,churn,72,64,8,650,1.5,7800,4524,3000,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+conservative,upsell,existing_upsell,1200,purchase_or_activation,60,72,12,150,1.5,2700,1566,1800,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+conservative,crosssell,existing_crosssell,1000,purchase_or_activation,40,50,10,90,1.5,1350,783,1500,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+conservative,reactivation,prior_unconverted_leads,300,purchase_or_activation,18,24,6,650,1.5,5850,3393,2400,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+base,retention,existing_retention,800,churn,72,56,16,650,1.5,15600,9048,4500,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+base,upsell,existing_upsell,1200,purchase_or_activation,60,90,30,150,1.5,6750,3915,2700,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+base,crosssell,existing_crosssell,1000,purchase_or_activation,40,60,20,90,1.5,2700,1566,2400,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+base,reactivation,prior_unconverted_leads,300,purchase_or_activation,18,30,12,650,1.5,11700,6786,3600,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+optimistic,retention,existing_retention,800,churn,72,48,24,650,1.5,23400,13572,6000,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+optimistic,upsell,existing_upsell,1200,purchase_or_activation,60,108,48,150,1.5,10800,6264,3600,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+optimistic,crosssell,existing_crosssell,1000,purchase_or_activation,40,80,40,90,1.5,5400,3132,3200,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot
+optimistic,reactivation,prior_unconverted_leads,300,purchase_or_activation,18,36,18,650,1.5,17550,10179,4800,synthetic_model_assumption,disjoint modeled cohorts; validate in real pilot

@@ -1,0 +1,43 @@
+{
+  "scenario": "AI Marketing Performance Manager",
+  "created_at": "2026-12-23T11:55:19.939594",
+  "data_type": "synthetic",
+  "period": "live_update",
+  "status": "PENDING_APPROVAL",
+  "budget_rub": 290160.14,
+  "target_efficiency_gain_pct": 20,
+  "assumptions": {
+    "cpl_reduction_pct": 10,
+    "relative_cr_growth_pct": 10
+  },
+  "current": {
+    "cpl": 483.6,
+    "cr": 0.125,
+    "activations": 75.0,
+    "cac": 3868.8
+  },
+  "forecast": {
+    "cpl": 435.24,
+    "cr": 0.1375,
+    "leads": 666.67,
+    "activations": 91.67,
+    "cac": 3165.38,
+    "efficiency_gain_pct": 22.22
+  },
+  "analytics_files": [
+    "S2_summary.csv",
+    "S2_channels.csv",
+    "S2_funnel.csv",
+    "S2_budget.csv",
+    "S2_ab.csv",
+    "S2_channel_diagnostics.csv",
+    "S2_budget_analysis.csv"
+  ],
+  "limitations": [
+    "Synthetic data",
+    "Incomplete December period",
+    "Forecast is not proven AI impact",
+    "Independent AB tests must not be combined",
+    "Efficiency is activations per marketing ruble"
+  ]
+}

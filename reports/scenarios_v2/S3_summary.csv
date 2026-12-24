@@ -1,0 +1,3 @@
+﻿period,requests,completed,completion_rate,nonactivated,screened_contactable
+baseline,2017,243,0.12047595438770452,4413,3533
+live_update,251,35,0.1394422310756972,525,423

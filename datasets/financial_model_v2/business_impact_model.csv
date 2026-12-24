@@ -1,0 +1,4 @@
+﻿scenario,as_is_rub,to_be_without_ai_rub,ai_opex_rub,implementation_rub,to_be_full_rub,gross_savings_rub,net_savings_rub,savings_pct,roi_pct,payback_days,activations_before,activations_after,revenue_before_rub,revenue_after_rub,incremental_margin_before_marketing_rub,net_business_impact_rub,hours_released,target_gap_rub,model_commercial_check,model_target_reached,status,gross_hours_released_before_added_work
+conservative,1894680,1762245,30000,60000,1852245,132435,42435,0.022397,0.4715,52.72,243,250,5842575,5861250,10832,53267,148,336501.0,True,False,synthetic_model_assumption,158
+base,1894680,1665753,30000,60000,1755753,228927,138927,0.073325,1.5436,27.15,243,255,5842575,5879325,21315,160242,129,240009.0,True,False,synthetic_model_assumption,158
+optimistic,1894680,1576961,30000,60000,1666961,317719,227719,0.120189,2.5302000000000002,18.77,243,263,5842575,5901675,34278,261997,113,151217.0,True,False,synthetic_model_assumption,158

@@ -1,0 +1,10 @@
+{
+  "scenario": "S1",
+  "as_is_minutes": 145.33999999999997,
+  "target_minutes": 116.27199999999999,
+  "monthly_volume": 20,
+  "baseline_quality_pass_rate": 0.9,
+  "hypothetical_monthly_net_rub_before_other_costs": 10727.199999999997,
+  "actual_to_be_minutes": null,
+  "actual_effect": null
+}

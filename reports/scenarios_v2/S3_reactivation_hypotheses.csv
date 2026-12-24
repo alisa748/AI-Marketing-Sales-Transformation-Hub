@@ -1,0 +1,7 @@
+﻿period,screened_leads,assumed_incremental_reactivation_rate,illustrative_extra_activations
+baseline,3533,0.02,70.66
+baseline,3533,0.05,176.65
+baseline,3533,0.1,353.3
+live_update,423,0.02,8.46
+live_update,423,0.05,21.150000000000002
+live_update,423,0.1,42.300000000000004

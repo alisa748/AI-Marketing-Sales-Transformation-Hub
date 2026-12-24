@@ -1,0 +1,10 @@
+id,направление,основные_артефакты,источник,статус,ограничение
+S1,Marketing Spend Optimization,financial_model.xlsx; economics_input/result; cost ledger,datasets/financial_model_v2/,model,нет фактической компании
+S2,Marketing Intelligence,S1 segment/competitor/tariff/feedback/MNP summaries,reports/scenarios_v2/ и reports/analytics/,project analysis,неполные срезы; источники могут быть unverified
+S3,Sales & Conversion Intelligence,sales conversion report; aggregate funnel and MNP,examples/sales_conversion/; reports/scenarios_v2/S3_*,project analysis,not CRM fact; 14-day cohort
+S4,AI Content Factory,copy deck; storyboard; landing; SVG assets,examples/campaign_mnp/,draft,не публиковалось; не запускалось
+S5,Customer Growth & Monetization,model workbook; report; charts,datasets/financial_model_v2/; examples/customer_growth/,model,disjoint assumed cohort; no company actual
+S6,Customer Retention,retention report; communications playbook,examples/retention/,model/draft,unknown status is not churn
+S7,Multi-Agent Marketing Campaign,MNP planning package and approval checklist,examples/campaign_mnp/,draft,90k forecast is not spend approval
+S8,Data & Process Modeling,AS IS/TO BE; register; sensitivity; notebook,examples/process/; notebooks/public/reproducible_process_analysis.ipynb,model,fictional MVNO; no actual effect
+S9,AI Marketing Performance Manager,channel/funnel diagnostics; performance outputs; analysis notebook,reports/scenarios_v2/S2_*; notebooks/v2/02_marketing_performance.ipynb,project analysis,not the V2 portfolio savings model; no causal proof

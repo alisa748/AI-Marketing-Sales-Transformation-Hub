@@ -1,0 +1,3 @@
+period,feedback_n,nps,mnp_n,mnp_not_completed_share
+baseline,1500,-40.33333333333333,2017,0.8795240456122955
+live_update,150,-33.33333333333333,251,0.8605577689243028

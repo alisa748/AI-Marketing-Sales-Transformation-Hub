@@ -1,0 +1,4 @@
+scenario_id,process,unit,monthly_volume,as_is_minutes,to_be_minutes,hourly_cost_rub,ai_cost_per_run_rub,quality_as_is,quality_to_be,source
+S1,Подготовка кампании,один согласованный план,,,,,,,,requires_new_measurement
+S2,Подготовка решения по эффективности,один согласованный отчёт,,,,,,,,verify_existing_baseline_definition
+S3,Подготовка плана реактивации,один согласованный план по одной когорте,,,,,,,,requires_new_measurement

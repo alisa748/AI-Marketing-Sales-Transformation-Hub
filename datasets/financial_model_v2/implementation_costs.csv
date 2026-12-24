@@ -1,0 +1,3 @@
+﻿cost_id,activity,hours,hourly_rate_rub,total_rub,status
+impl-integration,"Интеграция, настройка, тестирование",25,1400,35000,synthetic_model_assumption
+impl-training,"Обучение, управление изменениями",20,1250,25000,synthetic_model_assumption

@@ -1,0 +1,5 @@
+﻿scenario,arpu_rub,contribution_margin,monthly_churn_assumption,approx_margin_ltv_rub,channel_cac_rub,approx_ltv_to_channel_cac,basis,status
+as_is,650,0.58,0.030948,12181.77,3868.8,3.149,"steady-state geometric churn, no discounting; margin LTV not 90d revenue",synthetic_model_assumption
+conservative,650,0.58,0.030948,12181.77,3289.14,3.704,"steady-state geometric churn, no discounting; margin LTV not 90d revenue",synthetic_model_assumption
+base,650,0.58,0.030948,12181.77,3072.68,3.965,"steady-state geometric churn, no discounting; margin LTV not 90d revenue",synthetic_model_assumption
+optimistic,650,0.58,0.030948,12181.77,2793.66,4.361,"steady-state geometric churn, no discounting; margin LTV not 90d revenue",synthetic_model_assumption

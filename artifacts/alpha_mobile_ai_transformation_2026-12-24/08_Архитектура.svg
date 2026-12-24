@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#51657a"/></marker></defs>
+<rect width="1600" height="900" fill="#f4f7fb"/>
+<text x="80" y="74" font-family="Arial" font-size="30" font-weight="700" fill="#14243a">Архитектура AI Marketing &amp; Sales Transformation Hub V3.2</text>
+<text x="80" y="112" font-family="Arial" font-size="17" fill="#617286">Сплошная рамка — компонент/артефакт подтверждён; пунктир — планируемый корпоративный контур</text>
+<g font-family="Arial" fill="#14243a">
+<rect x="80" y="170" width="240" height="150" rx="18" fill="#ffffff" stroke="#16865d" stroke-width="4"/>
+<text x="105" y="215" font-size="24" font-weight="700">Интерфейсы</text><text x="105" y="254" font-size="18">OpenClaw Web UI</text><text x="105" y="284" font-size="18">Telegram · enabled</text>
+<rect x="390" y="150" width="270" height="190" rx="18" fill="#14243a" stroke="#16865d" stroke-width="4"/>
+<text x="425" y="198" font-size="26" font-weight="700" fill="#fff">MAIN</text><text x="425" y="237" font-size="18" fill="#dce5ef">Intake · план · QA</text><text x="425" y="270" font-size="18" fill="#dce5ef">Экономика · синтез</text><text x="425" y="303" font-size="18" fill="#dce5ef">Approval boundary</text>
+<rect x="735" y="130" width="330" height="230" rx="18" fill="#ffffff" stroke="#16865d" stroke-width="4"/>
+<text x="770" y="174" font-size="18" font-weight="700">Специализированные агенты</text>
+<text x="770" y="213" font-size="17">marketing-intelligence</text><text x="770" y="245" font-size="17">growth-marketing</text><text x="770" y="277" font-size="17">sales-intelligence</text><text x="770" y="309" font-size="17">content-creative</text>
+<rect x="1140" y="130" width="350" height="230" rx="18" fill="#ffffff" stroke="#16865d" stroke-width="4"/>
+<text x="1170" y="174" font-size="22" font-weight="700">RAG / Knowledge MCP</text><text x="1170" y="211" font-size="17">4 документов · 88 chunks</text><text x="1170" y="243" font-size="17">Qdrant · BGE-M3 · 1024-d</text><text x="1170" y="275" font-size="17">Dense + BM25 + RRF</text><text x="1170" y="307" font-size="17">Rerank code path</text><text x="1170" y="339" font-size="15" fill="#617286">Hybrid проверен сейчас</text>
+<rect x="80" y="435" width="330" height="190" rx="18" fill="#ffffff" stroke="#16865d" stroke-width="4"/>
+<text x="110" y="480" font-size="23" font-weight="700">Локальные материалы</text><text x="110" y="520" font-size="17">CSV / JSON / Excel</text><text x="110" y="552" font-size="17">Notebook / JupyterLab</text><text x="110" y="584" font-size="17">HTML · SVG · PPTX · PDF</text>
+<rect x="475" y="435" width="340" height="190" rx="18" fill="#ffffff" stroke="#16865d" stroke-width="4"/>
+<text x="505" y="480" font-size="23" font-weight="700">Economics MCP</text><text x="505" y="520" font-size="17">90 дней · RUB · unique IDs</text><text x="505" y="552" font-size="17">Шаблон / расчёт / реестр</text><text x="505" y="584" font-size="17">3 альтернативы пересчитаны</text>
+<rect x="880" y="435" width="300" height="190" rx="18" fill="#ffffff" stroke="#16865d" stroke-width="4"/>
+<text x="910" y="480" font-size="23" font-weight="700">Выходы и QA</text><text x="910" y="520" font-size="17">Executive report</text><text x="910" y="552" font-size="17">Dashboard / calculator</text><text x="910" y="584" font-size="17">Источники + ограничения</text>
+<rect x="1230" y="435" width="260" height="190" rx="18" fill="#fff7f7" stroke="#e21b3c" stroke-dasharray="14 10" stroke-width="5"/>
+<text x="1260" y="480" font-size="22" font-weight="700">Планируемые</text><text x="1260" y="520" font-size="17">CRM / billing</text><text x="1260" y="552" font-size="17">Ad platforms / consent</text><text x="1260" y="584" font-size="17">Только после approval</text>
+</g>
+<g stroke="#51657a" stroke-width="4" fill="none" marker-end="url(#arrow)">
+<path d="M320 245 H380"/><path d="M660 245 H725"/><path d="M1065 245 H1130"/>
+<path d="M525 350 V420"/><path d="M410 530 H465"/><path d="M815 530 H870"/><path d="M1180 530 H1220"/>
+</g>
+<rect x="80" y="700" width="1410" height="110" rx="18" fill="#14243a"/>
+<text x="115" y="745" font-family="Arial" font-size="22" font-weight="700" fill="#fff">Human-in-the-loop</text>
+<text x="115" y="782" font-family="Arial" font-size="17" fill="#dce5ef">AI готовит анализ/черновик. Человек утверждает бюджет, материал, запуск, CRM, клиентский контакт и масштабирование.</text>
+<text x="80" y="855" font-family="Arial" font-size="14" fill="#617286">Данные проекта: условный MVNO; production-интеграции Альфа-Мобайл и live customer data не подключены.</text>
+</svg>

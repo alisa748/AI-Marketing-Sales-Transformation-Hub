@@ -1,0 +1,87 @@
+﻿table,field,description
+customers,customer_id,Идентификатор абонента
+customers,lead_id,"Лид привлечения, пусто для старой базы"
+customers,activation_date,Дата подключения
+customers,region,Регион
+customers,segment,Сегмент
+customers,plan,Тариф
+customers,monthly_fee_rub,"Абонентская плата, руб/мес"
+customers,arpu_rub,"Модельный ARPU, руб/мес"
+customers,active,Активен на дату среза
+leads,lead_id,Идентификатор лида
+leads,campaign_id,Кампания привлечения
+leads,lead_date,Дата регистрации
+leads,region,Регион
+leads,segment,Сегмент
+leads,channel,Канал
+leads,visits,Число визитов до скоринга
+leads,engagement_score,Активность 0–100 до скоринга
+leads,intent,Заявленное намерение
+leads,contactable,"Доступность контакта, 0/1"
+leads,requested_mnp,"Интерес к MNP, 0/1"
+leads,converted_14d,"Подключение за 14 дней, пусто если неизвестно"
+leads,outcome_date,Дата подключения при конверсии
+marketing_campaigns,campaign_id,Идентификатор кампании
+marketing_campaigns,month,Месяц YYYY-MM
+marketing_campaigns,channel,Канал
+marketing_campaigns,region,Регион
+marketing_campaigns,spend_rub,"Фактические модельные расходы, руб"
+marketing_campaigns,impressions,Показы
+marketing_campaigns,clicks,Клики
+marketing_campaigns,leads,Уникальные лиды
+marketing_campaigns,qualified,Квалифицированные лиды
+marketing_campaigns,activations,Наблюдаемые подключения
+marketing_campaigns,revenue_90d_rub,Модельная ожидаемая выручка за 90 дней от наблюдаемых подключений
+marketing_campaigns,margin_90d_rub,Модельная маржа за 90 дней до маркетинговых расходов
+marketing_funnel,lead_id,Идентификатор лида
+marketing_funnel,campaign_id,Кампания
+marketing_funnel,lead_date,Дата регистрации
+marketing_funnel,qualified,"Квалифицирован, 0/1"
+marketing_funnel,application,"Заявка, 0/1"
+marketing_funnel,activated,"Наблюдаемое подключение, 0/1"
+sales_funnel,lead_id,Идентификатор лида
+sales_funnel,campaign_id,Кампания
+sales_funnel,lead_date,Дата регистрации
+sales_funnel,contacted,"Контакт установлен, 0/1"
+sales_funnel,qualified,"Квалифицирован, 0/1"
+sales_funnel,application,"Заявка, 0/1"
+sales_funnel,activated,"Подключение, 0/1"
+sales_funnel,stage,Последняя достигнутая стадия
+sales_funnel,loss_reason,Причина потери или пусто
+mnp_requests,request_id,Идентификатор заявки MNP
+mnp_requests,lead_id,Идентификатор лида
+mnp_requests,request_date,Дата намерения MNP
+mnp_requests,status,Статус переноса
+mnp_requests,barrier,Причина барьера или пусто
+customer_feedback,feedback_id,Идентификатор отзыва
+customer_feedback,customer_id,Идентификатор абонента
+customer_feedback,feedback_date,Дата отзыва
+customer_feedback,nps_score,Оценка рекомендации 0–10
+customer_feedback,topic,Тема
+customer_feedback,comment,Синтетическая текстовая обратная связь
+competitor_tariffs,offer_id,Идентификатор оффера
+competitor_tariffs,observed_date,Дата модельного наблюдения
+competitor_tariffs,operator,Вымышленный оператор
+competitor_tariffs,region,Регион
+competitor_tariffs,monthly_fee_rub,"Цена, руб/мес"
+competitor_tariffs,data_gb,"Пакет интернета, ГБ"
+competitor_tariffs,minutes,Минуты
+competitor_tariffs,requires_bank_card,"Требуется банковская карта, 0/1"
+competitor_tariffs,mnp_bonus_rub,"Бонус MNP, руб"
+competitor_tariffs,source_type,Тип источника
+ab_experiments,exposure_id,Идентификатор независимого участника
+ab_experiments,experiment_id,Эксперимент
+ab_experiments,exposure_date,Дата показа
+ab_experiments,variant,control или treatment
+ab_experiments,converted,"Конверсия, 0/1"
+marketing_budget,month,Месяц
+marketing_budget,channel,Канал
+marketing_budget,planned_rub,"Плановые расходы, руб"
+marketing_budget,actual_rub,"Фактические модельные расходы, руб"
+business_process_baseline,observation_id,Идентификатор замера
+business_process_baseline,scenario_id,Один из трех сценариев
+business_process_baseline,minutes_as_is,"Время операции до AI, мин"
+business_process_baseline,hourly_cost_rub,"Стоимость часа, руб"
+business_process_baseline,quality_pass,"Прошла контроль качества, 0/1"
+business_process_baseline,monthly_volume,Модельный объем операций в месяц
+business_process_baseline,ai_cost_per_run_rub,"Модельная переменная стоимость AI за операцию, руб"

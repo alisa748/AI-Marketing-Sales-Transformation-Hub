@@ -1,0 +1,4 @@
+﻿scenario,as_is_internal_hours,existing_to_be_internal_hours,gross_released_hours,additional_insourced_review_hours,additional_lifecycle_program_hours,rounded_incremental_hours,total_to_be_hours,net_released_hours,additional_cash_fot_rub,status,rule
+conservative,666,508,158,5.75,4,10,518,148,0,synthetic_model_assumption,assume extra tasks distinct from 15-process model; verify capacity; no salary savings
+base,666,508,158,21.0,8,29,537,129,0,synthetic_model_assumption,assume extra tasks distinct from 15-process model; verify capacity; no salary savings
+optimistic,666,508,158,33.0,12,45,553,113,0,synthetic_model_assumption,assume extra tasks distinct from 15-process model; verify capacity; no salary savings

@@ -1,0 +1,5 @@
+﻿scenario,channel_cost_rub,channel_activations,reactivation_activations,total_activations,existing_revenue_rub,acquisition_revenue_rub,upsell_crosssell_revenue_rub,total_revenue_rub,contribution_before_marketing_rub,channel_cac_rub,status,channel_leads,channel_cpl_rub,channel_lead_to_activation_cr,channel_acquisition_margin_romi_90d
+as_is,870480,225,18,243,5586750,236925,18900,5842575,3388693,3868.8,synthetic_model_assumption,1800,483.6,0.125,-0.853831
+conservative,743345,226,24,250,5594550,243750,22950,5861250,3399525,3289.14,synthetic_model_assumption,1574,472.26,0.143583,-0.82807
+base,691353,225,30,255,5602350,248625,28350,5879325,3410008,3072.68,synthetic_model_assumption,1520,454.84,0.148026,-0.815959
+optimistic,634161,227,36,263,5610150,256425,35100,5901675,3422971,2793.66,synthetic_model_assumption,1428,444.09,0.158964,-0.797577

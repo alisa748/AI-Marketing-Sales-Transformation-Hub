@@ -1,0 +1,9 @@
+﻿cost_id,resource,unit,quantity,unit_cost_rub,total_rub,status,basis
+ai-llm_input,llm_input,million tokens,8,500,4000,synthetic_model_assumption,illustrative incremental envelope; not provider invoice
+ai-llm_output,llm_output,million tokens,2,2000,4000,synthetic_model_assumption,illustrative incremental envelope; not provider invoice
+ai-embedding,embedding,million tokens,5,200,1000,synthetic_model_assumption,illustrative incremental envelope; not provider invoice
+ai-reranking,reranking,1000 requests,10,100,1000,synthetic_model_assumption,illustrative incremental envelope; not provider invoice
+ai-image_generation,image_generation,images,100,10,1000,synthetic_model_assumption,illustrative incremental envelope; not provider invoice
+ai-video_generation,video_generation,clips,10,100,1000,synthetic_model_assumption,illustrative incremental envelope; not provider invoice
+ai-infrastructure,infrastructure,months,3,3000,9000,synthetic_model_assumption,illustrative incremental envelope; not provider invoice
+ai-support,support,hours,7.5,1200,9000,synthetic_model_assumption,illustrative incremental envelope; not provider invoice

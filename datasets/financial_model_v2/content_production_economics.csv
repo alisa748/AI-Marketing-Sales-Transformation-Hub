@@ -1,0 +1,19 @@
+﻿scenario,cost_id,asset_type,required_assets,vendor_units_before,vendor_units_after,internal_or_ai_units_after,vendor_unit_cost_rub,before_rub,after_rub,cash_savings_rub,quality_gate,status,incremental_human_hours_per_insourced_unit,incremental_human_hours
+conservative,vendor-research,Исследования,6,6,5,1,5000,30000,25000,5000,human_review_same_scope,synthetic_model_assumption,2,2.0
+conservative,vendor-copy,Рекламные тексты и CRM-копирайтинг,24,24,21,3,1000,24000,21000,3000,human_review_same_scope,synthetic_model_assumption,0.5,1.5
+conservative,vendor-banner,Баннеры и изображения,18,18,15,3,2000,36000,30000,6000,human_review_same_scope,synthetic_model_assumption,0.75,2.25
+conservative,vendor-video,Видео,3,3,3,0,10000,30000,30000,0,human_review_same_scope,synthetic_model_assumption,2,0.0
+conservative,vendor-landing,Лендинги,3,3,3,0,12000,36000,36000,0,human_review_same_scope,synthetic_model_assumption,3,0.0
+conservative,vendor-deck,Презентации,4,4,4,0,6000,24000,24000,0,human_review_same_scope,synthetic_model_assumption,1.5,0.0
+base,vendor-research,Исследования,6,6,4,2,5000,30000,20000,10000,human_review_same_scope,synthetic_model_assumption,2,4.0
+base,vendor-copy,Рекламные тексты и CRM-копирайтинг,24,24,15,9,1000,24000,15000,9000,human_review_same_scope,synthetic_model_assumption,0.5,4.5
+base,vendor-banner,Баннеры и изображения,18,18,10,8,2000,36000,20000,16000,human_review_same_scope,synthetic_model_assumption,0.75,6.0
+base,vendor-video,Видео,3,3,2,1,10000,30000,20000,10000,human_review_same_scope,synthetic_model_assumption,2,2.0
+base,vendor-landing,Лендинги,3,3,2,1,12000,36000,24000,12000,human_review_same_scope,synthetic_model_assumption,3,3.0
+base,vendor-deck,Презентации,4,4,3,1,6000,24000,18000,6000,human_review_same_scope,synthetic_model_assumption,1.5,1.5
+optimistic,vendor-research,Исследования,6,6,3,3,5000,30000,15000,15000,human_review_same_scope,synthetic_model_assumption,2,6.0
+optimistic,vendor-copy,Рекламные тексты и CRM-копирайтинг,24,24,10,14,1000,24000,10000,14000,human_review_same_scope,synthetic_model_assumption,0.5,7.0
+optimistic,vendor-banner,Баннеры и изображения,18,18,6,12,2000,36000,12000,24000,human_review_same_scope,synthetic_model_assumption,0.75,9.0
+optimistic,vendor-video,Видео,3,3,2,1,10000,30000,20000,10000,human_review_same_scope,synthetic_model_assumption,2,2.0
+optimistic,vendor-landing,Лендинги,3,3,1,2,12000,36000,12000,24000,human_review_same_scope,synthetic_model_assumption,3,6.0
+optimistic,vendor-deck,Презентации,4,4,2,2,6000,24000,12000,12000,human_review_same_scope,synthetic_model_assumption,1.5,3.0

@@ -1,0 +1,32 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Калькулятор экономического эффекта</title>
+<style>
+:root{--navy:#14243a;--red:#e21b3c;--muted:#617286;--line:#dce3ec;--bg:#f4f6fa}
+body{margin:0;background:var(--bg);font:16px -apple-system,BlinkMacSystemFont,'Segoe UI',Arial;color:var(--navy)}
+main{max-width:1040px;margin:30px auto;padding:0 18px}header{background:var(--navy);color:white;border-radius:18px;padding:24px 30px}
+h1{margin:0 0 8px;font-size:28px}.sub{color:#d0d9e4}.control{display:flex;gap:12px;align-items:center;margin:20px 0;flex-wrap:wrap}
+select{border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;background:white}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px}.metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.label{font-size:13px;color:var(--muted)}.value{font-size:23px;font-weight:700;margin-top:8px}
+table{border-collapse:collapse;width:100%;margin-top:10px}th,td{padding:11px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{background:#eaf0f6}.red{color:var(--red);font-weight:700}
+.note{font-size:13px;color:var(--muted);line-height:1.55}
+</style><main><header><h1>Калькулятор экономического эффекта</h1><div class="sub">Сопоставление заранее рассчитанных вариантов на 90 дней · RUB</div></header>
+<div class="control"><label for="scenario">Выберите вариант:</label><select id="scenario"></select></div>
+<div class="grid" id="metrics"></div>
+<section class="card"><h2>Мост уникальных затрат</h2><table><thead><tr><th>Статья</th><th>AS IS</th><th>TO BE без AI/внедрения</th><th>AI OPEX</th><th>Внедрение</th><th>TO BE полный</th></tr></thead><tbody id="costs"></tbody></table></section>
+<section class="card"><h2>Методика</h2><p>Чистая экономия, ROI и срок окупаемости импортированы из пересчёта модели Economics MCP. В интерфейсе доступны только три заранее рассчитанные альтернативы; свободный ввод и интерполяция не выполняются.</p><p class="note">ФОТ остаётся неизменным. Высвобождённые часы не переводятся в денежную экономию. Выручка и маржинальный вклад показаны отдельно и не засчитываются в цель −20%. Сценарии не суммируются. Данные относятся к вымышленному MVNO и не являются фактическими данными Альфа-Мобайл.</p></section>
+<footer class="note">AI Marketing &amp; Sales Transformation Hub V3.2 · локальный файл без API/live-данных</footer></main>
+<script>
+const rows=[
+{id:'c',name:'Консервативный',full:1852245,pre:1762245,net:42435,pct:'2,24%',gap:336501,ai:30000,impl:60000,roi:'47,15%',payback:'52,72 дня',hours:148,contractors:166000,digital:743345,other:53700,activations:'243 → 250',revenue:18675,margin:10832},
+{id:'b',name:'Базовый',full:1755753,pre:1665753,net:138927,pct:'7,33%',gap:240009,ai:30000,impl:60000,roi:'154,36%',payback:'27,15 дня',hours:129,contractors:117000,digital:691353,other:58200,activations:'243 → 255',revenue:36750,margin:21315},
+{id:'o',name:'Оптимистичный',full:1666961,pre:1576961,net:227719,pct:'12,02%',gap:151217,ai:30000,impl:60000,roi:'253,02%',payback:'18,77 дня',hours:113,contractors:81000,digital:634161,other:62600,activations:'243 → 263',revenue:59100,margin:34278}];
+const fmt=n=>new Intl.NumberFormat('ru-RU').format(n);const sel=document.getElementById('scenario');rows.forEach(r=>{let o=document.createElement('option');o.value=r.id;o.textContent=r.name;sel.appendChild(o)});
+function show(){const r=rows.find(x=>x.id===sel.value);document.getElementById('metrics').innerHTML=[
+['AS IS',fmt(1894680)+' ₽'],['TO BE full',fmt(r.full)+' ₽'],['Чистая экономия',fmt(r.net)+' ₽'],['Доля бюджета',r.pct],['Разрыв до −20%',fmt(r.gap)+' ₽'],['ROI / payback',r.roi+' / '+r.payback],['Net высвобождено',r.hours+' ч'],['Активации (модель)',r.activations],['Δ revenue отдельно',fmt(r.revenue)+' ₽'],['Δ margin отдельно',fmt(r.margin)+' ₽']
+].map(a=>'<div class="metric"><div class="label">'+a[0]+'</div><div class="value">'+a[1]+'</div></div>').join('');
+document.getElementById('costs').innerHTML=[
+['ФОТ',799200,799200,0,0,799200],['Подрядчики',180000,r.contractors,0,0,r.contractors],['Digital',870480,r.digital,0,0,r.digital],['Прочие/lifecycle',45000,r.other,0,0,r.other],['AI OPEX',0,0,r.ai,0,r.ai],['Внедрение',0,0,0,r.impl,r.impl],['Итого',1894680,r.pre,r.ai,r.impl,r.full]
+].map((x,i)=>'<tr>'+x.map((v,j)=>'<td class="'+((i===6&&j>=2)?'red':'')+'">'+(j===0?v:fmt(v)+' ₽')+'</td>').join('')+'</tr>').join('')}
+sel.onchange=show;show();
+</script></html>

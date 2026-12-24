@@ -1,0 +1,9 @@
+﻿period,stage,count,conversion_from_prior
+baseline,lead,5000,1.0
+baseline,qualified,2340,0.468
+baseline,application,1162,0.4965811965811966
+baseline,activated,587,0.5051635111876076
+live_update,lead,600,1.0
+live_update,qualified,274,0.45666666666666667
+live_update,application,147,0.5364963503649635
+live_update,activated,75,0.5102040816326531

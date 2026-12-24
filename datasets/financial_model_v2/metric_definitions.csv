@@ -1,0 +1,11 @@
+﻿metric,formula,limitation
+CPL,channel cost / leads,Same channel and period; not full cost per lead
+CAC,channel cost / activations,"Channel CAC only; all-in CAC requires attribution of FOT, CRM, AI"
+CR,activations / leads,A 14-day cohort needs a mature observation window
+ROMI,(attributed contribution before acquisition cost - acquisition cost) / acquisition cost,Not incrementality unless controlled design; projected 90d billed service only
+ROAS,attributed revenue / ad spend,Do not mix all-channel cost including organic/owned with paid ad spend
+margin LTV,ARPU × contribution margin / monthly churn,Steady state simplification; not actual revenue or 90-day cash flow
+net cash saving,AS IS - TO BE full,Includes incremental AI and implementation; no released hours counted in cash
+net business impact,net cash saving + incremental contribution before marketing,"Same scope and 90d; CRM cost already in ledger, no double subtraction"
+goal,net cash saving / total modeled baseline cost,20% target; actual preservation of commercial performance not validated
+payback,90 × one-time implementation / (gross savings - AI operating cost),Uniform savings assumption from hub_v3; not observed schedule

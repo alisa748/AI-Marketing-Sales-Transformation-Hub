@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1095" role="img" aria-label="TO BE • AI-поддержка маркетинга и продаж">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#607D8B"/></marker></defs>
+<rect width="100%" height="100%" fill="#F6F9FB"/>
+<text x="52" y="52" font-family="Arial" font-size="28" font-weight="700" fill="#17324D">TO BE • AI-поддержка маркетинга и продаж</text>
+<text x="52" y="82" font-family="Arial" font-size="14" fill="#52606D">AS IS — реконструкция по агрегатам; TO BE — проектное решение с человеческим контролем.</text>
+<rect x="95" y="112" width="1090" height="78" rx="12" fill="#EAF2F7" stroke="#2F6F8F" stroke-width="2"/>
+<circle cx="62" cy="151.0" r="23" fill="#17324D"/><text x="62" y="157.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">1</text>
+<text x="120" y="141" font-family="Arial" font-size="18" font-weight="700" fill="#17324D">Автоматизация</text>
+<text x="120" y="168" font-family="Arial" font-size="14" fill="#34495E">Загрузка разрешённых агрегатов; даты, схема и дубли</text>
+<path d="M640 193 L640 220" fill="none" stroke="#607D8B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="95" y="228" width="1090" height="78" rx="12" fill="#E4F3F1" stroke="#2A9D8F" stroke-width="2"/>
+<circle cx="62" cy="267.0" r="23" fill="#17324D"/><text x="62" y="273.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">2</text>
+<text x="120" y="257" font-family="Arial" font-size="18" font-weight="700" fill="#17324D">ИИ + аналитик</text>
+<text x="120" y="284" font-family="Arial" font-size="14" fill="#34495E">Тематизация и brief с источниками; владелец продукта утверждает claims</text>
+<path d="M640 309 L640 336" fill="none" stroke="#607D8B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="95" y="344" width="1090" height="78" rx="12" fill="#E4F3F1" stroke="#2A9D8F" stroke-width="2"/>
+<circle cx="62" cy="383.0" r="23" fill="#17324D"/><text x="62" y="389.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">3</text>
+<text x="120" y="373" font-family="Arial" font-size="18" font-weight="700" fill="#17324D">ИИ → человек</text>
+<text x="120" y="400" font-family="Arial" font-size="14" fill="#34495E">Сценарии кампаний; владелец утверждает бюджет</text>
+<path d="M640 425 L640 452" fill="none" stroke="#607D8B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="95" y="460" width="1090" height="78" rx="12" fill="#E4F3F1" stroke="#2A9D8F" stroke-width="2"/>
+<circle cx="62" cy="499.0" r="23" fill="#17324D"/><text x="62" y="505.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">4</text>
+<text x="120" y="489" font-family="Arial" font-size="18" font-weight="700" fill="#17324D">ИИ → редактор</text>
+<text x="120" y="516" font-family="Arial" font-size="14" fill="#34495E">Draft/варианты из утверждённых фактов; проверка claims</text>
+<path d="M640 541 L640 568" fill="none" stroke="#607D8B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="95" y="576" width="1090" height="78" rx="12" fill="#E4F3F1" stroke="#2A9D8F" stroke-width="2"/>
+<circle cx="62" cy="615.0" r="23" fill="#17324D"/><text x="62" y="621.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">5</text>
+<text x="120" y="605" font-family="Arial" font-size="18" font-weight="700" fill="#17324D">Автоматизация + аналитик</text>
+<text x="120" y="632" font-family="Arial" font-size="14" fill="#34495E">Сверка метрик; ИИ объясняет аномалии; аналитик принимает</text>
+<path d="M640 657 L640 684" fill="none" stroke="#607D8B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="95" y="692" width="1090" height="78" rx="12" fill="#E4F3F1" stroke="#2A9D8F" stroke-width="2"/>
+<circle cx="62" cy="731.0" r="23" fill="#17324D"/><text x="62" y="737.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">6</text>
+<text x="120" y="721" font-family="Arial" font-size="18" font-weight="700" fill="#17324D">ИИ shadow + менеджер</text>
+<text x="120" y="748" font-family="Arial" font-size="14" fill="#34495E">Explainable score без записи; менеджер решает и действует</text>
+<path d="M640 773 L640 800" fill="none" stroke="#607D8B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="95" y="808" width="1090" height="78" rx="12" fill="#E4F3F1" stroke="#2A9D8F" stroke-width="2"/>
+<circle cx="62" cy="847.0" r="23" fill="#17324D"/><text x="62" y="853.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">7</text>
+<text x="120" y="837" font-family="Arial" font-size="18" font-weight="700" fill="#17324D">Человек</text>
+<text x="120" y="864" font-family="Arial" font-size="14" fill="#34495E">Контакт и статус; измерение зрелых этапов/причин</text>
+<path d="M640 889 L640 916" fill="none" stroke="#607D8B" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="95" y="924" width="1090" height="78" rx="12" fill="#E4F3F1" stroke="#2A9D8F" stroke-width="2"/>
+<circle cx="62" cy="963.0" r="23" fill="#17324D"/><text x="62" y="969.0" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">8</text>
+<text x="120" y="953" font-family="Arial" font-size="18" font-weight="700" fill="#17324D">Контроль + человек</text>
+<text x="120" y="980" font-family="Arial" font-size="14" fill="#34495E">Consent gate → holdout → утверждение → измерение</text>
+</svg>

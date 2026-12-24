@@ -1,0 +1,16 @@
+[
+  {
+    "period": "baseline",
+    "feedback_n": 1500,
+    "nps": -40.33333333333333,
+    "mnp_n": 2017,
+    "mnp_not_completed_share": 0.8795240456122955
+  },
+  {
+    "period": "live_update",
+    "feedback_n": 150,
+    "nps": -33.33333333333333,
+    "mnp_n": 251,
+    "mnp_not_completed_share": 0.8605577689243028
+  }
+]

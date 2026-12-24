@@ -1,0 +1,21 @@
+{
+  "start": "2026-12-23",
+  "status": "model",
+  "budget": null,
+  "tasks": 162,
+  "hours_before": 666,
+  "hours_after": 508,
+  "activations_before": null,
+  "activations_after": null,
+  "revenue_before": null,
+  "revenue_after": null,
+  "rows": [
+    {
+      "id": "process-ai-variable-v1",
+      "group": "ai",
+      "before": 0,
+      "after": 7290,
+      "source": "synthetic_model_assumption; derived as sum(monthly_volume × 3 × ai_cost_per_run_rub); excludes shared licence and implementation"
+    }
+  ]
+}

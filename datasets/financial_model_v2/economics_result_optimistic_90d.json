@@ -1,0 +1,54 @@
+{
+  "status": "model",
+  "groups": {
+    "fot": [
+      799200,
+      799200
+    ],
+    "contractors": [
+      180000,
+      81000
+    ],
+    "digital": [
+      870480,
+      634161
+    ],
+    "other": [
+      45000,
+      62600
+    ],
+    "ai": [
+      0,
+      30000
+    ],
+    "implementation": [
+      0,
+      60000
+    ]
+  },
+  "as_is": 1894680,
+  "to_be_without_ai": 1576961,
+  "to_be_full": 1666961,
+  "ai_tco_including_implementation": 90000,
+  "gross": 317719,
+  "net": 227719,
+  "cash_actual": null,
+  "hours_before": 666,
+  "hours_after": 553,
+  "hours_released": 113,
+  "cost_per_task": [
+    11695.56,
+    9734.33,
+    10289.88
+  ],
+  "roi_pct": 253.02,
+  "estimated_payback_days_uniform": 18.77,
+  "contribution_pp": 12.0189,
+  "target_share_pct": 60.09,
+  "remaining_rub": 151217.0,
+  "commercial_checks": [
+    true,
+    true
+  ],
+  "confirmed_goal": false
+}

@@ -1,0 +1,9 @@
+﻿period,stage,count,lead_count,rate_from_lead
+baseline,contacted,3790,5000,0.758
+baseline,qualified,2340,5000,0.468
+baseline,application,1162,5000,0.2324
+baseline,activated,587,5000,0.1174
+live_update,contacted,459,600,0.765
+live_update,qualified,274,600,0.45666666666666667
+live_update,application,147,600,0.245
+live_update,activated,75,600,0.125

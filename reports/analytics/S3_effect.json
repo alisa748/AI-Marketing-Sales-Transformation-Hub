@@ -1,0 +1,10 @@
+{
+  "scenario": "S3",
+  "as_is_minutes": 12.940000000000001,
+  "target_minutes": 10.352000000000002,
+  "monthly_volume": 1000,
+  "baseline_quality_pass_rate": 0.9,
+  "hypothetical_monthly_net_rub_before_other_costs": 48760.00000000001,
+  "actual_to_be_minutes": null,
+  "actual_effect": null
+}

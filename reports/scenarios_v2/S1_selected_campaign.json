@@ -1,0 +1,59 @@
+{
+  "scenario": "AI Campaign Manager",
+  "created_at": "2026-12-23T09:07:24.140163",
+  "data_type": "synthetic",
+  "period": "live_update",
+  "budget_rub": 90000,
+  "target_activations": 40,
+  "allocation_percent": {
+    "search": 30,
+    "bank_app": 15,
+    "social": 5,
+    "affiliate": 50
+  },
+  "forecast_leads": 302.6,
+  "forecast_activations": 39.87,
+  "forecast_cac_rub": 2257.1,
+  "target_completion_percent": 99.69,
+  "status": "PENDING_APPROVAL",
+  "limitations": [
+    "Linear forecast",
+    "Channel saturation not modeled",
+    "Synthetic historical data",
+    "Forecast is not measured business impact"
+  ],
+  "channels": [
+    {
+      "channel": "search",
+      "budget_rub": 27000.0,
+      "historical_cpl": 808.6350000000001,
+      "historical_cr": 0.20833333333333334,
+      "predicted_leads": 33.389600994268115,
+      "predicted_activations": 6.9561668738058575
+    },
+    {
+      "channel": "bank_app",
+      "budget_rub": 13500.0,
+      "historical_cpl": 207.82583333333332,
+      "historical_cr": 0.0,
+      "predicted_leads": 64.95823826842188,
+      "predicted_activations": 0.0
+    },
+    {
+      "channel": "social",
+      "budget_rub": 4500.0,
+      "historical_cpl": 500.22583333333336,
+      "historical_cr": 0.041666666666666664,
+      "predicted_leads": 8.995936835196103,
+      "predicted_activations": 0.37483070146650427
+    },
+    {
+      "channel": "affiliate",
+      "budget_rub": 45000.0,
+      "historical_cpl": 230.46333333333334,
+      "historical_cr": 0.16666666666666666,
+      "predicted_leads": 195.25882642213512,
+      "predicted_activations": 32.54313773702252
+    }
+  ]
+}

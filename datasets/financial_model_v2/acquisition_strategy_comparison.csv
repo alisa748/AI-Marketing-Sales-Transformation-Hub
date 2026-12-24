@@ -1,0 +1,7 @@
+﻿scenario,strategy,channel_cost_before_rub,channel_cost_after_rub,channel_activations_before,channel_activations_after,channel_cac_before_rub,channel_cac_after_rub,channel_cash_savings_rub,incremental_activations,incremental_acquisition_revenue_rub,incremental_acquisition_margin_rub,aggregation,status
+conservative,cost_preserve_volume,870480,743345,225,226,3868.8,3289.14,127135,1,975,566,alternative: do not sum strategies,synthetic_model_assumption
+conservative,growth_fixed_cap,870480,867280,225,249,3868.8,3483.05,3200,24,23400,13572,alternative: do not sum strategies,synthetic_model_assumption
+base,cost_preserve_volume,870480,691353,225,225,3868.8,3072.68,179127,0,0,0,alternative: do not sum strategies,synthetic_model_assumption
+base,growth_fixed_cap,870480,867280,225,265,3868.8,3272.75,3200,40,39000,22620,alternative: do not sum strategies,synthetic_model_assumption
+optimistic,cost_preserve_volume,870480,634161,225,227,3868.8,2793.66,236319,2,1950,1131,alternative: do not sum strategies,synthetic_model_assumption
+optimistic,growth_fixed_cap,870480,867280,225,282,3868.8,3075.46,3200,57,55575,32233,alternative: do not sum strategies,synthetic_model_assumption

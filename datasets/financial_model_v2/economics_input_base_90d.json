@@ -1,0 +1,206 @@
+{
+  "start": "2027-01-01",
+  "status": "model",
+  "budget": 1894680,
+  "tasks": 162,
+  "hours_before": 666,
+  "hours_after": 537,
+  "activations_before": 243,
+  "activations_after": 255,
+  "revenue_before": 5842575,
+  "revenue_after": 5879325,
+  "rows": [
+    {
+      "id": "allocated-fot",
+      "group": "fot",
+      "before": 799200,
+      "after": 799200,
+      "source": "assumptions.csv: 666 h × 1200; model"
+    },
+    {
+      "id": "channel-search",
+      "group": "digital",
+      "before": 218368,
+      "after": 174694,
+      "source": "budget_allocation_scenarios.csv: cost_preserve_volume; model"
+    },
+    {
+      "id": "channel-social",
+      "group": "digital",
+      "before": 198400,
+      "after": 119040,
+      "source": "budget_allocation_scenarios.csv: cost_preserve_volume; model"
+    },
+    {
+      "id": "channel-affiliate",
+      "group": "digital",
+      "before": 139841,
+      "after": 195777,
+      "source": "budget_allocation_scenarios.csv: cost_preserve_volume; model"
+    },
+    {
+      "id": "channel-bank_app",
+      "group": "digital",
+      "before": 135190,
+      "after": 94633,
+      "source": "budget_allocation_scenarios.csv: cost_preserve_volume; model"
+    },
+    {
+      "id": "channel-organic",
+      "group": "digital",
+      "before": 178681,
+      "after": 107209,
+      "source": "budget_allocation_scenarios.csv: cost_preserve_volume; model"
+    },
+    {
+      "id": "vendor-research",
+      "group": "contractors",
+      "before": 30000,
+      "after": 20000,
+      "source": "content_production_economics.csv; model"
+    },
+    {
+      "id": "vendor-copy",
+      "group": "contractors",
+      "before": 24000,
+      "after": 15000,
+      "source": "content_production_economics.csv; model"
+    },
+    {
+      "id": "vendor-banner",
+      "group": "contractors",
+      "before": 36000,
+      "after": 20000,
+      "source": "content_production_economics.csv; model"
+    },
+    {
+      "id": "vendor-video",
+      "group": "contractors",
+      "before": 30000,
+      "after": 20000,
+      "source": "content_production_economics.csv; model"
+    },
+    {
+      "id": "vendor-landing",
+      "group": "contractors",
+      "before": 36000,
+      "after": 24000,
+      "source": "content_production_economics.csv; model"
+    },
+    {
+      "id": "vendor-deck",
+      "group": "contractors",
+      "before": 24000,
+      "after": 18000,
+      "source": "content_production_economics.csv; model"
+    },
+    {
+      "id": "other-existing",
+      "group": "other",
+      "before": 45000,
+      "after": 45000,
+      "source": "assumptions: separate model envelope"
+    },
+    {
+      "id": "program-retention",
+      "group": "other",
+      "before": 0,
+      "after": 4500,
+      "source": "customer_monetization.csv; model"
+    },
+    {
+      "id": "program-upsell",
+      "group": "other",
+      "before": 0,
+      "after": 2700,
+      "source": "customer_monetization.csv; model"
+    },
+    {
+      "id": "program-crosssell",
+      "group": "other",
+      "before": 0,
+      "after": 2400,
+      "source": "customer_monetization.csv; model"
+    },
+    {
+      "id": "program-reactivation",
+      "group": "other",
+      "before": 0,
+      "after": 3600,
+      "source": "customer_monetization.csv; model"
+    },
+    {
+      "id": "ai-llm_input",
+      "group": "ai",
+      "before": 0,
+      "after": 4000,
+      "source": "ai_resource_costs.csv; model"
+    },
+    {
+      "id": "ai-llm_output",
+      "group": "ai",
+      "before": 0,
+      "after": 4000,
+      "source": "ai_resource_costs.csv; model"
+    },
+    {
+      "id": "ai-embedding",
+      "group": "ai",
+      "before": 0,
+      "after": 1000,
+      "source": "ai_resource_costs.csv; model"
+    },
+    {
+      "id": "ai-reranking",
+      "group": "ai",
+      "before": 0,
+      "after": 1000,
+      "source": "ai_resource_costs.csv; model"
+    },
+    {
+      "id": "ai-image_generation",
+      "group": "ai",
+      "before": 0,
+      "after": 1000,
+      "source": "ai_resource_costs.csv; model"
+    },
+    {
+      "id": "ai-video_generation",
+      "group": "ai",
+      "before": 0,
+      "after": 1000,
+      "source": "ai_resource_costs.csv; model"
+    },
+    {
+      "id": "ai-infrastructure",
+      "group": "ai",
+      "before": 0,
+      "after": 9000,
+      "source": "ai_resource_costs.csv; model"
+    },
+    {
+      "id": "ai-support",
+      "group": "ai",
+      "before": 0,
+      "after": 9000,
+      "source": "ai_resource_costs.csv; model"
+    },
+    {
+      "id": "impl-integration",
+      "group": "implementation",
+      "before": 0,
+      "after": 35000,
+      "source": "implementation_costs.csv; model"
+    },
+    {
+      "id": "impl-training",
+      "group": "implementation",
+      "before": 0,
+      "after": 25000,
+      "source": "implementation_costs.csv; model"
+    }
+  ],
+  "scenario": "base",
+  "scope": "MVNO_demo_90d_v2",
+  "capacity_note": "Existing 508 h plus modeled extra insourcing/lifecycle workload; no FOT cash reduction"
+}
