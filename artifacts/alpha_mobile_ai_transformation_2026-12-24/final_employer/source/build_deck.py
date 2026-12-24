@@ -1,4 +1,5 @@
 from pathlib import Path
+from urllib.parse import quote
 from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
@@ -564,9 +565,24 @@ txt(s,0.88,5.42,11.42,0.27,"Методологическое примечани�
 txt(s,0.88,5.77,11.40,0.62,
     "Все показатели и примеры — проектная демонстрационная модель условного MVNO, не фактические данные Альфа-Мобайл. V2 — плановый сценарий на 01.01–31.03.2027; причинный эффект и сохранение результата требуют сопоставимой зрелой когорты и контролируемого измерения.",
     11.6,C["white"])
-txt(s,0.88,6.66,11.40,0.22,
-    "GitHub (private): https://github.com/alisa748/AI-Marketing-Sales-Transformation-Hub",
-    9.5,C["muted"])
+repo_url = "https://github.com/alisa748/AI-Marketing-Sales-Transformation-Hub"
+github_line = txt(s,0.88,6.63,11.40,0.22,
+    "GitHub (private): " + repo_url, 9.5,C["muted"])
+github_line.text_frame.paragraphs[0].runs[0].hyperlink.address = repo_url
+resource_links = [
+    ("Документы", repo_url + "/tree/main/docs", 1.48, 0.82),
+    ("Демо", repo_url + "/tree/main/artifacts/alpha_mobile_ai_transformation_2026-12-24", 2.50, 0.60),
+    ("Dashboard (HTML)", repo_url + "/blob/main/" + quote("artifacts/alpha_mobile_ai_transformation_2026-12-24/06_Панель_сценариев.html", safe="/"), 3.42, 1.35),
+    ("Calculator (HTML)", repo_url + "/blob/main/" + quote("artifacts/alpha_mobile_ai_transformation_2026-12-24/07_Калькулятор_экономического_эффекта.html", safe="/"), 4.96, 1.42),
+    ("Jupyter", repo_url + "/tree/main/notebooks/public/v2", 6.60, 0.75),
+    ("Actions", repo_url + "/actions", 7.52, 0.68),
+]
+txt(s,0.88,6.89,0.52,0.16,"Links:",8.0,C["muted"],True,margin=0.01)
+for label, url, x, width in resource_links:
+    link_box = txt(s,x,6.89,width,0.16,label,8.0,C["blue"],margin=0.01)
+    run = link_box.text_frame.paragraphs[0].runs[0]
+    run.hyperlink.address = url
+    run.font.underline = True
 
 prs.save(OUT)
 print(f"saved {OUT} ({len(prs.slides)} slides)")
