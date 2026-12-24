@@ -96,6 +96,7 @@ Dashboard и калькулятор — автономные файлы для �
 
 - analytics_v2/, rag/, mcp-server/ — локальные компоненты аналитики и retrieval.
 - datasets/financial_model_v2/ — альтернативные сценарии, cost ledger, Excel-модель, MCP-входы и сохранённые расчётные результаты.
+- datasets/quality_report.json — итоговая проверка структурной целостности проектных демонстрационных данных.
 - reports/scenarios_v2/ — готовые агрегированные результаты S1–S3.
 - scenarios/v2/ — входные брифы основных сценариев.
 - artifacts/alpha_mobile_ai_transformation_2026-12-24/ — комплект материалов для руководителя и демонстрационные артефакты.

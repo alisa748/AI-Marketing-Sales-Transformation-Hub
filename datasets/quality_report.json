@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "checks": [
+    "unique customer/lead/campaign keys",
+    "foreign keys",
+    "activation reconciliation",
+    "funnel monotonicity",
+    "campaign-level lead and activation counts",
+    "budget reconciliation"
+  ],
+  "base_counts": {
+    "customers": 10000,
+    "leads": 5000,
+    "marketing_campaigns": 300,
+    "marketing_funnel": 5000,
+    "sales_funnel": 5000,
+    "mnp_requests": 2017,
+    "customer_feedback": 1500,
+    "competitor_tariffs": 100,
+    "ab_experiments": 10000,
+    "marketing_budget": 30,
+    "business_process_baseline": 30
+  },
+  "live_counts": {
+    "customers": 75,
+    "leads": 600,
+    "marketing_campaigns": 25,
+    "marketing_funnel": 600,
+    "sales_funnel": 600,
+    "mnp_requests": 251,
+    "customer_feedback": 150,
+    "competitor_tariffs": 20,
+    "ab_experiments": 1000,
+    "marketing_budget": 5,
+    "business_process_baseline": 0
+  },
+  "baseline_metrics": {
+    "spend_rub": 2001306.44,
+    "leads": 5000,
+    "activations": 587,
+    "CAC_rub": 3409.38,
+    "lead_to_activation": 0.1174,
+    "modeled_ROMI_90d": -0.65211
+  },
+  "live_update_metrics": {
+    "spend_rub": 290160.14,
+    "leads": 600,
+    "activations": 75,
+    "CAC_rub": 3868.8,
+    "lead_to_activation": 0.125,
+    "modeled_ROMI_90d": -0.698275
+  }
+}
